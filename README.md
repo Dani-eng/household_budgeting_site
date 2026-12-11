@@ -16,6 +16,7 @@ It starts with sample data for a fictional family in Indianapolis to help user f
 - Edit household details and budget benchmarks
 - Export, import, or download an Excel template
 
+## Requirements
 Open index.html in a browser. Excel tools use SheetJS from a CDN, and the weather forecast needs an internet connection.
 
 Website can be accessed at: https://dani-eng.github.io/household_budgeting_site/ 
